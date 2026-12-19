@@ -10,21 +10,15 @@ Architectural and museum lighting solutions designed for precise beam control, h
 - Residential accent lighting
 - Custom project lighting solutions
 
-## Featured Product
+### GP9090-24W Zoomable Track Light
 
-### GSWY3030-7W Adjustable Zoom Pendant Light
+24W, Ra ≥97, ≥1800 lm, 9°–60° mechanical zoom, 355° rotation and 90° tilt. Available in black or white, with optional anti-glare accessories and Triac, 0–10V, or DALI dimming.
 
-- Power: 7W
-- CRI: ≥95
-- Beam angle: 10°–50° stepless zoom
-- Suspension cord: 200–1730 mm adjustable
-- Housing: Black or white
-- Optional: Honeycomb anti-glare grille
-
-Ideal for dining tables, bedside areas, artwork, and exhibition accent lighting.
+Ideal for large murals, sculptures, historical scenes, and high-ceiling exhibition spaces.
 
 **Product page:**  
-https://www.orientlume.com/product/gswy3030-7w-adjustable-zoom-pendant-light/
+https://orientlume.com/product/gp9090-24w-zoomable-track-light/
+
 
 ## Contact
 
